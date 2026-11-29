@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Sahay
+- First-aid guides and keywords live in src/lib/sahay-data.ts, bundled in code so guidance works offline.
+- Emergency contacts and the demo toggle are kept in localStorage by explicit user request (no backend).
+- Voice commands route through one handler ref in src/components/Sahay.tsx so recognition callbacks always see fresh state; recognition pauses while speech plays so the app doesn't hear itself.
